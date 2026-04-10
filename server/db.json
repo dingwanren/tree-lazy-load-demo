@@ -1,0 +1,40 @@
+{
+  "treeNodes": [
+    {"id": 1, "name": "技术研发部", "parentId": null, "isLeaf": false},
+    {"id": 2, "name": "市场营销部", "parentId": null, "isLeaf": false},
+    {"id": 3, "name": "人力资源部", "parentId": null, "isLeaf": false},
+    {"id": 4, "name": "财务管理部", "parentId": null, "isLeaf": false},
+    {"id": 5, "name": "行政办公室", "parentId": null, "isLeaf": false},
+
+    {"id": 11, "name": "前端开发组", "parentId": 1, "isLeaf": false},
+    {"id": 12, "name": "后端开发组", "parentId": 1, "isLeaf": false},
+    {"id": 13, "name": "测试组", "parentId": 1, "isLeaf": true},
+
+    {"id": 21, "name": "线上营销组", "parentId": 2, "isLeaf": true},
+    {"id": 22, "name": "品牌推广组", "parentId": 2, "isLeaf": true},
+    {"id": 23, "name": "市场调研组", "parentId": 2, "isLeaf": false},
+
+    {"id": 31, "name": "招聘组", "parentId": 3, "isLeaf": true},
+    {"id": 32, "name": "培训发展组", "parentId": 3, "isLeaf": true},
+    {"id": 33, "name": "薪酬福利组", "parentId": 3, "isLeaf": true},
+
+    {"id": 41, "name": "会计核算组", "parentId": 4, "isLeaf": true},
+    {"id": 42, "name": "预算管理组", "parentId": 4, "isLeaf": true},
+    {"id": 43, "name": "审计组", "parentId": 4, "isLeaf": true},
+
+    {"id": 51, "name": "文档管理组", "parentId": 5, "isLeaf": true},
+    {"id": 52, "name": "后勤保障组", "parentId": 5, "isLeaf": true},
+    {"id": 53, "name": "资产管理组", "parentId": 5, "isLeaf": true},
+
+    {"id": 111, "name": "React小组", "parentId": 11, "isLeaf": true},
+    {"id": 112, "name": "Vue小组", "parentId": 11, "isLeaf": true},
+    {"id": 113, "name": "小程序组", "parentId": 11, "isLeaf": true},
+
+    {"id": 121, "name": "Java小组", "parentId": 12, "isLeaf": true},
+    {"id": 122, "name": "Go小组", "parentId": 12, "isLeaf": true},
+    {"id": 123, "name": "Python小组", "parentId": 12, "isLeaf": true},
+
+    {"id": 231, "name": "用户调研组", "parentId": 23, "isLeaf": true},
+    {"id": 232, "name": "数据分析组", "parentId": 23, "isLeaf": true}
+  ]
+}

@@ -1,0 +1,49 @@
+.app-container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 24px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.app-container h1 {
+  text-align: center;
+  color: #1890ff;
+  margin-bottom: 24px;
+}
+
+.tree-wrapper {
+  padding: 16px;
+  background: #f5f5f5;
+  border-radius: 4px;
+}
+
+.tips {
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 16px;
+  padding: 8px 12px;
+  background: #e6f7ff;
+  border-left: 3px solid #1890ff;
+  border-radius: 2px;
+}
+
+/* 错误节点样式 */
+.ant-tree-node-content-wrapper {
+  cursor: pointer;
+}
+
+.ant-tree-node-content-wrapper:hover {
+  background-color: #f5f5f5;
+}
+
+.error-node {
+  color: #f56c6c;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.error-node:hover {
+  background-color: #fef0f0;
+}

@@ -1,0 +1,14 @@
+{
+  "name": "tree-lazy-load-demo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "server": "pnpm --filter server start",
+    "dev:react": "pnpm --filter react-demo dev",
+    "dev:vue": "pnpm --filter vue-demo dev",
+    "dev": "concurrently \"pnpm run server\" \"pnpm run dev:react\" \"pnpm run dev:vue\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

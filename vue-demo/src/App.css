@@ -1,0 +1,47 @@
+.app-container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 24px;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.app-container h1 {
+  text-align: center;
+  color: #409eff;
+  margin-bottom: 24px;
+}
+
+.tree-wrapper {
+  padding: 16px;
+  background: #f5f5f5;
+  border-radius: 4px;
+}
+
+.tips {
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 16px;
+  padding: 8px 12px;
+  background: #ecf5ff;
+  border-left: 3px solid #409eff;
+  border-radius: 2px;
+}
+
+.error-node {
+  color: #f56c6c;
+  cursor: pointer;
+  font-weight: bold;
+  padding: 4px 8px;
+  border-radius: 4px;
+  transition: background-color 0.3s;
+}
+
+.error-node:hover {
+  background-color: #fef0f0;
+}
+
+.normal-node {
+  color: #333;
+}
